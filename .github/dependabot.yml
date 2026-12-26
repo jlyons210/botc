@@ -8,6 +8,7 @@ updates:
       time: "06:00"
       timezone: Etc/UTC
     open-pull-requests-limit: 5
+    target-branch: dev
 
   - package-ecosystem: github-actions
     directory: /
@@ -17,3 +18,4 @@ updates:
       time: "06:00"
       timezone: Etc/UTC
     open-pull-requests-limit: 5
+    target-branch: dev
