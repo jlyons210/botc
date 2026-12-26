@@ -1,6 +1,6 @@
 {
   "name": "botc",
-  "version": "0.29.0",
+  "version": "0.29.1",
   "private": true,
   "description": "My most ambitious Discord bot yet.",
   "scripts": {
@@ -33,23 +33,23 @@
   "homepage": "https://github.com/jlyons210/botc#readme",
   "type": "module",
   "dependencies": {
-    "@elevenlabs/elevenlabs-js": "2.78.0",
-    "discord.js": "14.28.1",
-    "openai": "7.56.0",
-    "sharp": "0.35.5"
+    "@elevenlabs/elevenlabs-js": "2.86.0",
+    "discord.js": "14.29.0",
+    "openai": "7.82.1",
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.6",
-    "eslint": "10.14.0",
-    "eslint-config-prettier": "10.1.8",
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-security": "4.2.1",
     "eslint-plugin-tsdoc": "0.5.4",
-    "globals": "17.14.0",
+    "globals": "17.15.1",
     "husky": "9.1.7",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.2",
-    "vitest": "5.1.0"
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
   }
 }
